@@ -1,1 +1,1 @@
-Welcome to the sinatra_project wiki!
+チーム4のsinatraプロジェクトです。
